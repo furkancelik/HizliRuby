@@ -1,62 +1,62 @@
-# 03.Temel Girdi ve Çıktı İşlemleri
+# 03.Temel Girdi ve Ã‡Ä±ktÄ± Ä°ÅŸlemleri
 
-## Çıktı İşlemleri Puts ve Print
-puts metodu kendisinden sonra gelen metinleri yazar ve hemen arkasından \n (yeni satır karakteri) ekler yani alt satıra geçer.
-print metodunun puts metodundan farkı \n karakterini eklememesidir.
-Diğer bir farklarından birtaneside puts metodu tampon belleği hemen temizlerken prit metodu bunu yapmaz
+## Ã‡Ä±ktÄ± Ä°ÅŸlemleri Puts ve Print
+puts metodu kendisinden sonra gelen metinleri yazar ve hemen arkasÄ±ndan \n (yeni satÄ±r karakteri) ekler yani alt satÄ±ra geÃ§er.
+print metodunun puts metodundan farkÄ± \n karakterini eklememesidir.
+DiÄŸer bir farklarÄ±ndan birtaneside puts metodu tampon belleÄŸi hemen temizlerken prit metodu bunu yapmaz
 
-## Girdi İşlemleri Gets
-Kullanıcıdan bir bilgi girişi beklediğimizde kullanılan metot gets metodudur.
+## Girdi Ä°ÅŸlemleri Gets
+KullanÄ±cÄ±dan bir bilgi giriÅŸi beklediÄŸimizde kullanÄ±lan metot gets metodudur.
 
 ```
-print "Adınız: "
+print "AdÄ±nÄ±z: "
 ad = gets
-print "Merhaba" , ad , "Hoşgeldin!"
+print "Merhaba" , ad , "HoÅŸgeldin!"
 ```
-Çıktı Şöyle Olacaktır;
+Ã‡Ä±ktÄ± ÅÃ¶yle OlacaktÄ±r;
 ```
-Adınız: Furkan
+AdÄ±nÄ±z: Furkan
 Merhaba Furkan
-Hoşgeldin!
+HoÅŸgeldin!
 ```
 
-bir sorun var gibi ad değişkeninden sonra alt satıra geçti print ifadesinde \n karakteri kullanmadık ve kullanıcıda girmedi aslında bu bir sorun değildir.
-Gets metodu kullanıcının girdiği metnin sonuna  \n karakteri ekler bunu Rubynin **inspect** metodunu kullarak görebiliriz.
+bir sorun var gibi ad deÄŸiÅŸkeninden sonra alt satÄ±ra geÃ§ti print ifadesinde \n karakteri kullanmadÄ±k ve kullanÄ±cÄ±da girmedi aslÄ±nda bu bir sorun deÄŸildir.
+Gets metodu kullanÄ±cÄ±nÄ±n girdiÄŸi metnin sonuna  \n karakteri ekler bunu Rubynin **inspect** metodunu kullarak gÃ¶rebiliriz.
 
 **Nedir bu inspect metodu?**.
 
-Bu metod herhangibir nesneye ait detayları almamıza yardımcı olur.
+Bu metod herhangibir nesneye ait detaylarÄ± almamÄ±za yardÄ±mcÄ± olur.
 
 ```
 print ad.inspect		#Furkan\n
 ```
-şeklinde bir çıktı alırız yani yukardada belirttiğimiz gibi gets metodu kullanıcı girdisinden sonra \n karakterini eklemiş. Bundan nasıl mı kurtulacaksınız
+ÅŸeklinde bir Ã§Ä±ktÄ± alÄ±rÄ±z yani yukardada belirttiÄŸimiz gibi gets metodu kullanÄ±cÄ± girdisinden sonra \n karakterini eklemiÅŸ. Bundan nasÄ±l mÄ± kurtulacaksÄ±nÄ±z
 **chop**  Keserek.
 
 ```
-print "Adınız: "
+print "AdÄ±nÄ±z: "
 ad = gets.chop
-print "Merhaba" , ad , "Hoşgeldin!"
+print "Merhaba" , ad , "HoÅŸgeldin!"
 ```
  
-Şeklinde değiştirdiğimizde ekran çıktısı
+Åeklinde deÄŸiÅŸtirdiÄŸimizde ekran Ã§Ä±ktÄ±sÄ±
  
-`Merhaba Furkan Hoşgeldin!` Şeklinde olacaktır.
+`Merhaba Furkan HoÅŸgeldin!` Åeklinde olacaktÄ±r.
 
-**chop** , **chomp** Metodlarını İnceleyelim.
+**chop** , **chomp** MetodlarÄ±nÄ± Ä°nceleyelim.
 
 ```
 cogul = "arabalar"
 tekil = cogul.chomp "lar"
 print tekil
 ```
-Ekran Çıktısı araba olacaktır.
-chomp ve chop farkları;
+Ekran Ã‡Ä±ktÄ±sÄ± araba olacaktÄ±r.
+chomp ve chop farklarÄ±;
 chop metodu metnin en son karakterini siler.
-chomp metodu metnin son karakteri \n  veya \r ise siler değilse hiçbir işlem yapmaz 
+chomp metodu metnin son karakteri \n  veya \r ise siler deÄŸilse hiÃ§bir iÅŸlem yapmaz 
 ```
 ad = "Furkan"
 yeni_ad_1 = ad.chop		#Furka
 yeni_ad_2 = ad.chomp	#Furkan
 ```
-Şeklinde olacaktır ekran çıktısı.
+Åeklinde olacaktÄ±r ekran Ã§Ä±ktÄ±sÄ±.

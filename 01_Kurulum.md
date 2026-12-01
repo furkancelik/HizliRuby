@@ -1,20 +1,20 @@
 # 01.Kurulum
-### Windows Ortamı İçin
+### Windows OrtamÄ± Ä°Ã§in
 
 http://rubyinstaller.org/downloads/
-Adresinden İndirebilirsiniz ve exe dosyasını çalıştırarak kuruluma başlayabilirsiniz.
+Adresinden Ä°ndirebilirsiniz ve exe dosyasÄ±nÄ± Ã§alÄ±ÅŸtÄ±rarak kuruluma baÅŸlayabilirsiniz.
 
-### Linux ve Mac OS İçin Kurulum
+### Linux ve Mac OS Ä°Ã§in Kurulum
 
-Komut Satırında;
+Komut SatÄ±rÄ±nda;
 ```
 $ sudo apt-get install ruby
 ```
 
-Komutu ile kurabilirsiniz ve yüklenip yüklenmediğini komut satırında
+Komutu ile kurabilirsiniz ve yÃ¼klenip yÃ¼klenmediÄŸini komut satÄ±rÄ±nda
 
 ```
 $ ruby -v
 ```
-İle Kontrol Edebilirsiniz.
+Ä°le Kontrol Edebilirsiniz.
 

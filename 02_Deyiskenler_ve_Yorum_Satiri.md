@@ -1,45 +1,45 @@
-# 02.Değişkenler ve Yorum Satırı
+# 02.DeÄŸiÅŸkenler ve Yorum SatÄ±rÄ±
 
-### Yorum Satırı
+### Yorum SatÄ±rÄ±
 
-Yorum Satırı Oluşturabilmek İçin Diez (#) karakteri kullanılır.
+Yorum SatÄ±rÄ± OluÅŸturabilmek Ä°Ã§in Diez (#) karakteri kullanÄ±lÄ±r.
 
 ```
-# bu tek satırlık bi yorum satırıdır
+# bu tek satÄ±rlÄ±k bi yorum satÄ±rÄ±dÄ±r
 ```
 
-Çok Satırlık  yorumlar için 
+Ã‡ok SatÄ±rlÄ±k  yorumlar iÃ§in 
 
 ```
 =begin
-çok 
-satırlı
+Ã§ok 
+satÄ±rlÄ±
 yorumlar
 =end
 ```
 
-Şeklinde Kullanılır.
+Åeklinde KullanÄ±lÄ±r.
 
-### Değişkenler
+### DeÄŸiÅŸkenler
 
-Değişken isimleri küçük yada büyük harf , alt tire (_),$,@,@@ karakterlerinden birisiyle başlamak zorundadır.
+DeÄŸiÅŸken isimleri kÃ¼Ã§Ã¼k yada bÃ¼yÃ¼k harf , alt tire (_),$,@,@@ karakterlerinden birisiyle baÅŸlamak zorundadÄ±r.
 
-##### Değişken Örnekleri
+##### DeÄŸiÅŸken Ã–rnekleri
 ```
-Geçerli İsimlendirme                  Geçersiz İsimlendirme
-toplam			#Yerel Değişken            	-sayi
-kULLANici_Adi	#Yerel Değişken				sen&ben
-_Yakit_Tipi		#Yerel Değişken				veri#Tipi
-$altif_no		#Global Değişken			2_B_OR_Not_2_b
-@adres_bilgisi	#Örnek Değişkeni			@gmail.com
-@@sinif_adi		#Sınıf Değişkeni			@@cok iyi
+GeÃ§erli Ä°simlendirme                  GeÃ§ersiz Ä°simlendirme
+toplam			#Yerel DeÄŸiÅŸken            	-sayi
+kULLANici_Adi	#Yerel DeÄŸiÅŸken				sen&ben
+_Yakit_Tipi		#Yerel DeÄŸiÅŸken				veri#Tipi
+$altif_no		#Global DeÄŸiÅŸken			2_B_OR_Not_2_b
+@adres_bilgisi	#Ã–rnek DeÄŸiÅŸkeni			@gmail.com
+@@sinif_adi		#SÄ±nÄ±f DeÄŸiÅŸkeni			@@cok iyi
 PI_SAYISI		#Sabit						AVAGADRO_SABITI*
 ```
-##### Değişkenlere Değer Atamak
+##### DeÄŸiÅŸkenlere DeÄŸer Atamak
 
-Genellikle ` = ` kullanılır.
+Genellikle ` = ` kullanÄ±lÄ±r.
 
-Rubi'nin özelliklerinden birtanesi **Paralel Değişken Atama**dır.
+Rubi'nin Ã¶zelliklerinden birtanesi **Paralel DeÄŸiÅŸken Atama**dÄ±r.
 
 ```
 a,b,c = 1,2,3
@@ -47,60 +47,60 @@ a,b,c = 1,2,3
 # b = 2 oldu
 # c = 3 oldu
 ```
-İki değişkenin değerini birbiriyle değiştirmek zorunda kaldığımız durumlarda başka bir programlama diliyle yapılmaya kalksak geçici bir değişken 
-ouşturmamız gerekecek ona bir değeri eklememiz gerekecekti şu şekilde;
+Ä°ki deÄŸiÅŸkenin deÄŸerini birbiriyle deÄŸiÅŸtirmek zorunda kaldÄ±ÄŸÄ±mÄ±z durumlarda baÅŸka bir programlama diliyle yapÄ±lmaya kalksak geÃ§ici bir deÄŸiÅŸken 
+ouÅŸturmamÄ±z gerekecek ona bir deÄŸeri eklememiz gerekecekti ÅŸu ÅŸekilde;
 
 ```
 gecici = a
 a = b
 b = gecici
 ```
-şeklinde a'nın değeri ile b'nin değerlerini değiştirmiş olduk ama bunu Ruby'de paralel atamayı kullanarak;
+ÅŸeklinde a'nÄ±n deÄŸeri ile b'nin deÄŸerlerini deÄŸiÅŸtirmiÅŸ olduk ama bunu Ruby'de paralel atamayÄ± kullanarak;
 
 ```
 a,b = b,a
 ```
 
-Şeklinde Yapabiliriz.
+Åeklinde Yapabiliriz.
 
-#### Değişken Türleri
-##### Yerel Değişkenler
-Yerel Değişkenler sadece tanımlandıkları blok içerisinde kullanılabilirler. Mesela bir döngü içinde tanımlanan bir yerel değişken döngü dışında erişilemez.
-**Yerel Değişkenler Küçük Harf ya da Alt Tire (_) Karakteriyle Başlamak Zorundadır.**
+#### DeÄŸiÅŸken TÃ¼rleri
+##### Yerel DeÄŸiÅŸkenler
+Yerel DeÄŸiÅŸkenler sadece tanÄ±mlandÄ±klarÄ± blok iÃ§erisinde kullanÄ±labilirler. Mesela bir dÃ¶ngÃ¼ iÃ§inde tanÄ±mlanan bir yerel deÄŸiÅŸken dÃ¶ngÃ¼ dÄ±ÅŸÄ±nda eriÅŸilemez.
+**Yerel DeÄŸiÅŸkenler KÃ¼Ã§Ã¼k Harf ya da Alt Tire (_) Karakteriyle BaÅŸlamak ZorundadÄ±r.**
 
 ```
 sayac = 0
 _sayac = 4
-ornek_degisken = "Örnek"
+ornek_degisken = "Ã–rnek"
 ```
 
-**Yerel Değişkenleri Tanımladığımız Anda İlk Değerini Vermek Zorundayız Aksi Taktirde Yorumlayıcı Bu Tanımlamalara Bir Değişken Tanımlaması Yerine Metod Çağrısı Olarak Algılar ve undefined method (tanımlanmamış metod) hatası verir.
+**Yerel DeÄŸiÅŸkenleri TanÄ±mladÄ±ÄŸÄ±mÄ±z Anda Ä°lk DeÄŸerini Vermek ZorundayÄ±z Aksi Taktirde YorumlayÄ±cÄ± Bu TanÄ±mlamalara Bir DeÄŸiÅŸken TanÄ±mlamasÄ± Yerine Metod Ã‡aÄŸrÄ±sÄ± Olarak AlgÄ±lar ve undefined method (tanÄ±mlanmamÄ±ÅŸ metod) hatasÄ± verir.
 
 		
-##### Global Değişkenler
+##### Global DeÄŸiÅŸkenler
 
-Global değişkenler yerel değişkenlerin aksine nerede tanımlandıklarına bakılmaksızın tüm program boyunca kullanılabilirler.
-Global değişkenler tanımlanırken isminin başında ` $ ` (dolar) işareti bulunmalıdır.
-Global değişkenin tanımlandığı anda ilk değerinin verilmemesi durumunda yorumlayıcı bunu **nill** (boş) olarak değerlendirir. Dolayısıyla ilk değer vermek zorunlu değildir.
+Global deÄŸiÅŸkenler yerel deÄŸiÅŸkenlerin aksine nerede tanÄ±mlandÄ±klarÄ±na bakÄ±lmaksÄ±zÄ±n tÃ¼m program boyunca kullanÄ±labilirler.
+Global deÄŸiÅŸkenler tanÄ±mlanÄ±rken isminin baÅŸÄ±nda ` $ ` (dolar) iÅŸareti bulunmalÄ±dÄ±r.
+Global deÄŸiÅŸkenin tanÄ±mlandÄ±ÄŸÄ± anda ilk deÄŸerinin verilmemesi durumunda yorumlayÄ±cÄ± bunu **nill** (boÅŸ) olarak deÄŸerlendirir. DolayÄ±sÄ±yla ilk deÄŸer vermek zorunlu deÄŸildir.
 
-##### Sınıf Değişkeni
-Sınıf değişkeninin isminin başında iki adet ` @ ` karakteri bulunur ve bu sınıfın tüm örnek nesneleri tarafından kullanılabilirdir.
-**Yerel değişkenler gibi oluşturuldukları anda ilk değeri verilmelidir.**
+##### SÄ±nÄ±f DeÄŸiÅŸkeni
+SÄ±nÄ±f deÄŸiÅŸkeninin isminin baÅŸÄ±nda iki adet ` @ ` karakteri bulunur ve bu sÄ±nÄ±fÄ±n tÃ¼m Ã¶rnek nesneleri tarafÄ±ndan kullanÄ±labilirdir.
+**Yerel deÄŸiÅŸkenler gibi oluÅŸturulduklarÄ± anda ilk deÄŸeri verilmelidir.**
 
 ```
 @@toplam  = 0
 ```
 
-##### Örnek Değişkenleri
-Sınıf değişkenlerine benzer ancak bu değişkenler o sınıftan türemiş olan geçerli örnek tarafından erişibilirdirler. İsimlerinin başında ` @ ` karakteri bulunur.
-**Yorumlayıcı ilk değer verilmesi konusunda Global değişkenlere davrandığı gibi davranır yani nill olarak algılanır**
+##### Ã–rnek DeÄŸiÅŸkenleri
+SÄ±nÄ±f deÄŸiÅŸkenlerine benzer ancak bu deÄŸiÅŸkenler o sÄ±nÄ±ftan tÃ¼remiÅŸ olan geÃ§erli Ã¶rnek tarafÄ±ndan eriÅŸibilirdirler. Ä°simlerinin baÅŸÄ±nda ` @ ` karakteri bulunur.
+**YorumlayÄ±cÄ± ilk deÄŸer verilmesi konusunda Global deÄŸiÅŸkenlere davrandÄ±ÄŸÄ± gibi davranÄ±r yani nill olarak algÄ±lanÄ±r**
 
 ```
 @isim  = "Furkan"		
 ```
 
 ##### Sabitler
-Program boyunca değerinin değişmeyeceğini düşündüğümüz değişkenleri sabit olarak adlandırabiliriz. Sabit isimleri büyük harfle başlamak zorundadırlar. Genellikle tümü büyük harfle yazılır.
+Program boyunca deÄŸerinin deÄŸiÅŸmeyeceÄŸini dÃ¼ÅŸÃ¼ndÃ¼ÄŸÃ¼mÃ¼z deÄŸiÅŸkenleri sabit olarak adlandÄ±rabiliriz. Sabit isimleri bÃ¼yÃ¼k harfle baÅŸlamak zorundadÄ±rlar. Genellikle tÃ¼mÃ¼ bÃ¼yÃ¼k harfle yazÄ±lÄ±r.
 
 ```
 KDV_ORANI = 0.18
@@ -108,34 +108,34 @@ KARBOM_ATOM_NO = 6
 ```
 
 ##### Semboller
-Diğer dillerde olmayan semboller Ruby'e özeldir.
-Semboller metinlere çok benzerler. Aralarındaki en büyük fark;
-Metinler her oluşturulduğunda içeriği aynıda olsa bellekte yeni bir String nesnesi oluşturulur ama semboller bellekte sadece bir kez oluşturulurlar ve tüm oturum boyunca burada sabittirler.
-Ruby de her nesnenin bir kimliği vardır bu kimlik bilgisine ` object_id ` metodu ile erişiriz.
+DiÄŸer dillerde olmayan semboller Ruby'e Ã¶zeldir.
+Semboller metinlere Ã§ok benzerler. AralarÄ±ndaki en bÃ¼yÃ¼k fark;
+Metinler her oluÅŸturulduÄŸunda iÃ§eriÄŸi aynÄ±da olsa bellekte yeni bir String nesnesi oluÅŸturulur ama semboller bellekte sadece bir kez oluÅŸturulurlar ve tÃ¼m oturum boyunca burada sabittirler.
+Ruby de her nesnenin bir kimliÄŸi vardÄ±r bu kimlik bilgisine ` object_id ` metodu ile eriÅŸiriz.
 
 ```
 puts "Metin".object_id	#23432596
 puts "Metin".object_id	#23223846
 ```
-Görüldüğü gibi aynı karakterleri içerdikleri halde her metin için yeni bir nesne oluşturulur. Şimdi aynı örneği semboller için yapalım.
-**Semboller : (iki nokta üst üste) karakteriyle başlarlar. (bazı durumlar hariç).**
+GÃ¶rÃ¼ldÃ¼ÄŸÃ¼ gibi aynÄ± karakterleri iÃ§erdikleri halde her metin iÃ§in yeni bir nesne oluÅŸturulur. Åimdi aynÄ± Ã¶rneÄŸi semboller iÃ§in yapalÄ±m.
+**Semboller : (iki nokta Ã¼st Ã¼ste) karakteriyle baÅŸlarlar. (bazÄ± durumlar hariÃ§).**
 
 ```
 puts :metin.object_id		#548932
 puts :metin.object_id		#548932
 ```
 
-Şeklinde sonuç almış olduk.
+Åeklinde sonuÃ§ almÄ±ÅŸ olduk.
 	
 
-##### Kısaca Değişkenler
+##### KÄ±saca DeÄŸiÅŸkenler
 
-| **İlk Karakterler**	| **Değişken Türü** |
+| **Ä°lk Karakterler**	| **DeÄŸiÅŸken TÃ¼rÃ¼** |
 | --------------------- |:-----------------:|
-| a-z veya alt tire (_) | Yerel Değişken    |
-| $         			| Global Değişken   |
-| @@   					| Sınıf Değişkeni   |
-| @   					| Örnek Değişkeni   |
+| a-z veya alt tire (_) | Yerel DeÄŸiÅŸken    |
+| $         			| Global DeÄŸiÅŸken   |
+| @@   					| SÄ±nÄ±f DeÄŸiÅŸkeni   |
+| @   					| Ã–rnek DeÄŸiÅŸkeni   |
 | A-Z   				| Sabit			    |
 | :  					| Semboller		    |
 		

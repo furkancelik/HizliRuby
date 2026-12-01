@@ -1,6 +1,6 @@
-#05.Sayılar
+#05.SayÄ±lar
 
-Rubyde herşey nesne olduğu için Rubyde sayı oluşturmak için de Numeric sınıfı kullanılır.
+Rubyde herÅŸey nesne olduÄŸu iÃ§in Rubyde sayÄ± oluÅŸturmak iÃ§in de Numeric sÄ±nÄ±fÄ± kullanÄ±lÄ±r.
 
 ```
 				    Numeric
@@ -14,8 +14,8 @@ Rubyde herşey nesne olduğu için Rubyde sayı oluşturmak için de Numeric sınıfı ku
  
 ```
 
-Numeric sınıfı yukarıdaki gibi alt sınıfları içerir.
-Integer sınıfı tamsayıları temsil etmek için kullanılır. Integer sınıfı Fixnum ve Bignum adında iki sınıf içerir.
+Numeric sÄ±nÄ±fÄ± yukarÄ±daki gibi alt sÄ±nÄ±flarÄ± iÃ§erir.
+Integer sÄ±nÄ±fÄ± tamsayÄ±larÄ± temsil etmek iÃ§in kullanÄ±lÄ±r. Integer sÄ±nÄ±fÄ± Fixnum ve Bignum adÄ±nda iki sÄ±nÄ±f iÃ§erir.
 
 ```
 p sayi = 2**30-1		#=> 1073741823
@@ -25,25 +25,25 @@ p sayi = 2**30			#=> 1073741824
 p sayi.class			#=> Bignum
 ```
 
-31bit içinde saklayabileceğimiz en büyük sayı 2**30-1 dir fixnum sınıfında saklanır sayı 1 artırıldığında fixnum sınırını aştığı için Ruby otomatik olarak sayıyı bignum sınıfına geçirmiştir.
+31bit iÃ§inde saklayabileceÄŸimiz en bÃ¼yÃ¼k sayÄ± 2**30-1 dir fixnum sÄ±nÄ±fÄ±nda saklanÄ±r sayÄ± 1 artÄ±rÄ±ldÄ±ÄŸÄ±nda fixnum sÄ±nÄ±rÄ±nÄ± aÅŸtÄ±ÄŸÄ± iÃ§in Ruby otomatik olarak sayÄ±yÄ± bignum sÄ±nÄ±fÄ±na geÃ§irmiÅŸtir.
 
-Sayının okunabilirliğini arttırmak için ` _ ` kullanılır bu alt tire sayının deyerini değiştirmeyecektir.
+SayÄ±nÄ±n okunabilirliÄŸini arttÄ±rmak iÃ§in ` _ ` kullanÄ±lÄ±r bu alt tire sayÄ±nÄ±n deyerini deÄŸiÅŸtirmeyecektir.
 
 ```
 p sayi = 1_234_567_890		#=> 1234567890
 ```
 
-> Bir sayının bellekte kaç bayt yer kapladığını öğrenmek için ` size ` metodu kullanılır.
+> Bir sayÄ±nÄ±n bellekte kaÃ§ bayt yer kapladÄ±ÄŸÄ±nÄ± Ã¶ÄŸrenmek iÃ§in ` size ` metodu kullanÄ±lÄ±r.
 
 ```
 p 12.size	#=> 4
 ```
 
-Sayı oluştururken dikkat edilmesi gereken şeylerden biriside onluk sistemdeki bir sayının sıfır ile başlamaması gerektiğidir.
-Bir sayıyı başında sıfır kullanarak yazarsak Ruby bu sayıyı sekizlik (octal) sistemde bir sayı larak algılar.
-Sayının içerisinde 0..7 aralığında rakamlar kullanırsak ruby bunu otomatik olarak onluk sisteme çevirir 7'den büyük bir rakam kullanıldığında
-ise hata mesajı verir. Bununla beraber Ruby, ikilik (binary) ve onaltılık (hexdecimal) tabanındaki sayıları da kullanmamıza imkan tanır. 
-Örnek olarak:
+SayÄ± oluÅŸtururken dikkat edilmesi gereken ÅŸeylerden biriside onluk sistemdeki bir sayÄ±nÄ±n sÄ±fÄ±r ile baÅŸlamamasÄ± gerektiÄŸidir.
+Bir sayÄ±yÄ± baÅŸÄ±nda sÄ±fÄ±r kullanarak yazarsak Ruby bu sayÄ±yÄ± sekizlik (octal) sistemde bir sayÄ± larak algÄ±lar.
+SayÄ±nÄ±n iÃ§erisinde 0..7 aralÄ±ÄŸÄ±nda rakamlar kullanÄ±rsak ruby bunu otomatik olarak onluk sisteme Ã§evirir 7'den bÃ¼yÃ¼k bir rakam kullanÄ±ldÄ±ÄŸÄ±nda
+ise hata mesajÄ± verir. Bununla beraber Ruby, ikilik (binary) ve onaltÄ±lÄ±k (hexdecimal) tabanÄ±ndaki sayÄ±larÄ± da kullanmamÄ±za imkan tanÄ±r. 
+Ã–rnek olarak:
 
 ```
 p sayi = 025			#=> 21
@@ -58,29 +58,29 @@ p sayi = 0X1AB			#=> 427
 	
 ```
 
-Float sınıfını ise ondalık sayılarla çalışmak için kullanırız.
+Float sÄ±nÄ±fÄ±nÄ± ise ondalÄ±k sayÄ±larla Ã§alÄ±ÅŸmak iÃ§in kullanÄ±rÄ±z.
 ```
 sayi = 3.14159
 p sayi.class		#=> Float
 ```
 
-Bilimsel gösterim olarak bilinen yöntemin Rubyde kullanımı şu şekildedir;
+Bilimsel gÃ¶sterim olarak bilinen yÃ¶ntemin Rubyde kullanÄ±mÄ± ÅŸu ÅŸekildedir;
 
 ```
 p sayi = 6.02e23		#=> 6.02e+23 
-#(6.02*10^23) şeklinde ifade edilir.
+#(6.02*10^23) ÅŸeklinde ifade edilir.
 ```
 
-Complex sınıfı karmaşık sayılar üzerinde çalışırken kullanılır ``a+bi ` şeklinde tanımlanırlar ve kullanılırlar.
+Complex sÄ±nÄ±fÄ± karmaÅŸÄ±k sayÄ±lar Ã¼zerinde Ã§alÄ±ÅŸÄ±rken kullanÄ±lÄ±r ``a+bi ` ÅŸeklinde tanÄ±mlanÄ±rlar ve kullanÄ±lÄ±rlar.
 
 ```
 p Complex(1)			#=> (1+0i)
 p Complex(3,4)			#=> (3+4i)
 p Complex(3.1,8.2)		#=> (3.1+8.2i)
 ```
-**Bir sayıyı karmaşık sayıya çevirmek için `to_c` metodu kullanılır.**
+**Bir sayÄ±yÄ± karmaÅŸÄ±k sayÄ±ya Ã§evirmek iÃ§in `to_c` metodu kullanÄ±lÄ±r.**
 
-Rational sınıfı ile rasyonel sayıları sınıfımıza dahil ederiz. İlk parametre pay ikinci parametre ise paydadır.
+Rational sÄ±nÄ±fÄ± ile rasyonel sayÄ±larÄ± sÄ±nÄ±fÄ±mÄ±za dahil ederiz. Ä°lk parametre pay ikinci parametre ise paydadÄ±r.
 ```
 p Rational(1)					#=>(1/1)
 p Rational(3,5)					#=>(3/5)
@@ -91,19 +91,19 @@ p Rational('0.1')				#=>(1/10)
 p Rational('2/3')				#=>(2/3)
 p 0.3.rationalize				#=> (3/10)
 ```
-Rasyonal sayı oluşturmak için bazı örnekler bu şekildedir. 3.satırda rasyonal sayının otomatik olarak sadeleştiği görülebilir.
-5.satırda ise Float türünden bir sayıyı Rational türüne çevrildiğinde nasıl bir sonuç alacağını görüyoruz. Bu sonuç float türünden olan 
-sayıların hafızada saklanma şeklinden kaynaklanmaktadır. Dönüşümü tam sayı olarak yapmak istersek 6 ve 7. satırlardaki gibi parametreyi metin olarak göndermeliyiz. Son satırdaki metod ise alternatif olarak kullanılabilir.
+Rasyonal sayÄ± oluÅŸturmak iÃ§in bazÄ± Ã¶rnekler bu ÅŸekildedir. 3.satÄ±rda rasyonal sayÄ±nÄ±n otomatik olarak sadeleÅŸtiÄŸi gÃ¶rÃ¼lebilir.
+5.satÄ±rda ise Float tÃ¼rÃ¼nden bir sayÄ±yÄ± Rational tÃ¼rÃ¼ne Ã§evrildiÄŸinde nasÄ±l bir sonuÃ§ alacaÄŸÄ±nÄ± gÃ¶rÃ¼yoruz. Bu sonuÃ§ float tÃ¼rÃ¼nden olan 
+sayÄ±larÄ±n hafÄ±zada saklanma ÅŸeklinden kaynaklanmaktadÄ±r. DÃ¶nÃ¼ÅŸÃ¼mÃ¼ tam sayÄ± olarak yapmak istersek 6 ve 7. satÄ±rlardaki gibi parametreyi metin olarak gÃ¶ndermeliyiz. Son satÄ±rdaki metod ise alternatif olarak kullanÄ±labilir.
 
-BigDecimal sınıfı ise yüksek hassasiyet gerektiren işlemler için kullanılır. Float tipinden olan sayıları bellekte saklanma şekillerinden kaynaklanan bazı problemler oluşabilir.
-Aşşağıdaki örnekteki gibi Float türünden sayılarla çalışmak zaman zaman sorun oluşturabilir.
+BigDecimal sÄ±nÄ±fÄ± ise yÃ¼ksek hassasiyet gerektiren iÅŸlemler iÃ§in kullanÄ±lÄ±r. Float tipinden olan sayÄ±larÄ± bellekte saklanma ÅŸekillerinden kaynaklanan bazÄ± problemler oluÅŸabilir.
+AÅŸÅŸaÄŸÄ±daki Ã¶rnekteki gibi Float tÃ¼rÃ¼nden sayÄ±larla Ã§alÄ±ÅŸmak zaman zaman sorun oluÅŸturabilir.
 
 ```
 p 0.5-0.4			#=> 0.09999999999999998
 p 0.4-0.1			#=> 0.03000000000000004
 ```
 
-Bu sorunu çözmek için BigDecimal türü kullanılabilir. BigDecimal türü bir kütüphane olarak sunulmaktadır  **require** anahtar kelimesini kullanarak
+Bu sorunu Ã§Ã¶zmek iÃ§in BigDecimal tÃ¼rÃ¼ kullanÄ±labilir. BigDecimal tÃ¼rÃ¼ bir kÃ¼tÃ¼phane olarak sunulmaktadÄ±r  **require** anahtar kelimesini kullanarak
 kodumuza dahil etmemiz gerekmektedir.
 
 ```
